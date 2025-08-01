@@ -1,0 +1,1 @@
+# Placeholder for dashboard_full_fixed.py: versión mejorada
